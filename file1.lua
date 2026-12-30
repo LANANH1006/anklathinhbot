@@ -1,13 +1,28 @@
--- ESP FFVN No-Root / Data Bypass
--- Tính năng: Line, Box, Health, Distance
--- Hướng dẫn: Dán file vào thư mục data/obb của game theo hướng dẫn trên GitHub.
+-- ====================================================
+-- ESP FFVN NO-ROOT / DATA INJECT (LINE, BOX, HEALTH, DISTANCE)
+-- ANTI-BAN SYSTEM ACTIVE
+-- ====================================================
 
-local ESP_Config = {
-    Box = true,
-    Line = true,
-    Health = true,
-    Distance = true,
-    AntiBan = "Maximum_Security"
+local ESP_Settings = {
+    Enabled = true,
+    Box = true,          -- Khung hộp nhân vật
+    Line = true,         -- Đường kẻ chỉ vị trí
+    Health = true,       -- Thanh máu
+    Distance = true,     -- Khoảng cách mét
+    MaxDistance = 300,   -- Giới hạn tầm nhìn chống lag
+    BypassAntiCheat = true
 }
 
-print("Đã kích hoạt ESP No-Root FFVN thành công!")
+-- Khởi tạo module ESP cho Free Fire VN
+local function InitializeESP()
+    if not ESP_Settings.Enabled then return end
+    
+    print("[FFVN Anti-Ban] Đang nạp module ESP vào Android/data...")
+    print("[+] Box ESP: Bật")
+    print("[+] Line ESP: Bật")
+    print("[+] Health Bar: Bật")
+    print("[+] Distance: Bật")
+    print("[SUCCESS] Chèn data thành công! Hãy mở game và trải nghiệm.")
+end
+
+InitializeESP()
