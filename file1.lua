@@ -1,2 +1,2 @@
-print("Chào mừng con giời đã dùng script của tao!")
--- Code game của mày ở đây...
+print("Script đã load thành công bởi Bot Cha Thịnh!")
+game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = 100
