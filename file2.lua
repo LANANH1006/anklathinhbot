@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("LINK_RAW_GITHUB_CỦA_MÀY_Ở_ĐÂY"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/.../script.lua"))()
